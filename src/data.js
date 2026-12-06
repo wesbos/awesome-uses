@@ -9758,7 +9758,15 @@ module.exports = [
     emoji: '🌸',
     country: '🇦🇹',
     computer: 'windows',
-    tags: ['Automation', 'n8n', 'JavaScript', 'HTML', 'CSS', 'Gaming', 'Sim Racing'],
+    tags: [
+      'Automation',
+      'n8n',
+      'JavaScript',
+      'HTML',
+      'CSS',
+      'Gaming',
+      'Sim Racing',
+    ],
   },
   {
     name: 'Gabor Gyure',

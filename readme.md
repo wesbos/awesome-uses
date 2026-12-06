@@ -427,6 +427,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Dennis Muensterer](https://muensterer.tech/uses) — Inherently lazy and striving to do less.
 * [Yash Singh](https://www.yashsingh.us/uses) — Fullstack web software developer
 * [Celso Palmeira Neto](https://celsoneto.com.br/uses) — Software Engineer focused on Backend development
+* [Cmax](https://cmax-cmd.github.io/setup.html) — Automates invoice sorting with n8n at work. At home: an all-white Ryzen PC, a sim rig and a cherry tree drawn in ASCII.
 * [Gabor Gyure](https://www.gaborgyure.com/uses) — Fullstack developer with lots of love for industry and engineering in Europe. In love with boardsports, the semantic and accessible web
 * [Ben Brougher](https://benbrougher.tech/uses) — Full stack enterprise web devloper from the Pacific Northwest.
 * [Diogo Moreira](https://diogomoreira.dev/uses) — Professor, Software Engineer and Researcher.
