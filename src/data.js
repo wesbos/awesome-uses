@@ -9751,6 +9751,16 @@ module.exports = [
     ],
   },
   {
+    name: 'Cmax',
+    description:
+      'Automates invoice sorting with n8n at work. At home: an all-white Ryzen PC, a sim rig and a cherry tree drawn in ASCII.',
+    url: 'https://cmax-cmd.github.io/setup.html',
+    emoji: '🌸',
+    country: '🇦🇹',
+    computer: 'windows',
+    tags: ['Automation', 'n8n', 'JavaScript', 'HTML', 'CSS', 'Gaming', 'Sim Racing'],
+  },
+  {
     name: 'Gabor Gyure',
     description:
       'Fullstack developer with lots of love for industry and engineering in Europe. In love with boardsports, the semantic and accessible web',
