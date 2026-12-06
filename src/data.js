@@ -11341,6 +11341,17 @@ module.exports = [
     ],
   },
   {
+    name: 'Mac App Index',
+    description:
+      'Independent Mac app catalog and editorial setup for testing Apple Silicon hardware, native macOS utilities, and developer tools.',
+    url: 'https://macappindex.com/uses',
+    country: '🇺🇸',
+    emoji: '💻',
+    computer: 'apple',
+    phone: 'iphone',
+    tags: ['macOS', 'Developer', 'Open Source', 'Apple Silicon', 'Next.js'],
+  },
+  {
     name: 'Michael Rolfsen',
     description: 'Designer and Front-of-the-Front-End Dev. I suck at guitar.',
     url: 'https://boldandfriendly.de/uses',
