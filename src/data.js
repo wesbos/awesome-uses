@@ -165,7 +165,7 @@ module.exports = [
       'React',
       'Next.js',
       'UI/UX',
-      'Musician'
+      'Musician',
     ],
   },
   {

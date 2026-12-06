@@ -37,6 +37,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Built By Pete](https://builtbypete.net/uses) — Tech, Networking, Smart Home, DIY & Maker project enthusiast
 * [Steven W. Buehler](https://swb72.us/uses) — Gloriously awkward 50-something. Reporting Administrator/Developer. Musician. Disney World Junkie.
 * [Annabelle Feiler](https://sparks-of-joy.neocities.org/uses) — Artist and freelance designer
+* [Abyan Raditya](https://www.byanrkh.cc/writings/uses) — Develoepr & Musician
 * [Angad Singh](https://singhangad.in/uses) — Lead Software Engineer specializing in Android Development
 * [David M. Schulman](https://dmschulman.com/uses) — Frontend developer & sometimes electronic musician focused on building tidy design ecosystems, based in Philadelphia, PA.
 * [Hasse Ramlev Wilson](https://notes.ramlev.com/uses/) — Code - run - sleep ... Coffee
