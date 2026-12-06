@@ -269,6 +269,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Jayden Garridan Bridges](https://foreverliketh.is/docs/assortments/uses/) — Teacher. Web Developer.
 * [Vladimir Vo](https://vldmr.website/uses) — Frontend developer with passion for great product design
 * [Joseph Shambrook](https://josephshambrook.dev/uses) — Front-end developer based in Edinburgh, UK
+* [Ralph King Jr](https://kingralph.dev/uses) — Software engineer building web apps, automation, and platform tooling end-to-end.
 * [Andy Cetnarskyj](https://www.just-andy.uk/uses) — Design Systems Designer from Edinburgh, UK
 * [Arvin Zhao](https://isarvin.com/uses) — An introverted geek with great passion.
 * [Robert Hopman](https://roberthopman.com/uses) — Practical guides on syntax, patterns, upgrades, and software development best practices
