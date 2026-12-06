@@ -500,6 +500,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Anh Thang Bui](https://anhthang.org/uses/) — Software Engineer who passionate about building web applications and sites using Node & JS frameworks.
 * [Habib Hinn](https://habibhinn.com/uses) — Pricipal Engineer & Senior Frontend Engineer
 * [Jibin Thomas](https://jibin.tech/uses) — Front-End Developer & Casual Blogger. CSS, Javascript & React
+* [Mac App Index](https://macappindex.com/uses) — Independent Mac app catalog and editorial setup for testing Apple Silicon hardware, native macOS utilities, and developer tools.
 * [Michael Rolfsen](https://boldandfriendly.de/uses) — Designer and Front-of-the-Front-End Dev. I suck at guitar.
 * [Michael Read](https://www.michaelcread.com/uses) — Full Stack Web Developer.
 * [Max Bonnefin](https://bonnef.in/uses) — Senior back-end software engineer in Chesterfield, England.
