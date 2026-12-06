@@ -151,6 +151,24 @@ module.exports = [
     ],
   },
   {
+    name: 'Abyan Raditya',
+    description: 'Develoepr & Musician',
+    url: 'https://www.byanrkh.cc/writings/uses',
+    emoji: '🍕',
+    country: '🇮🇩',
+    computer: 'windows',
+    phone: 'iphone',
+    tags: [
+      'Vercel',
+      'Developer',
+      'Web Developer',
+      'React',
+      'Next.js',
+      'UI/UX',
+      'Musician'
+    ],
+  },
+  {
     name: 'Angad Singh',
     description: 'Lead Software Engineer specializing in Android Development',
     url: 'https://singhangad.in/uses',
