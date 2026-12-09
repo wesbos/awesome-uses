@@ -10514,27 +10514,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Jibin Thomas',
-    description:
-      'Front-End Developer & Casual Blogger. CSS, Javascript & React',
-    url: 'https://jibin.tech/uses',
-    twitter: '@real_jibin',
-    emoji: '⚡',
-    country: '🇮🇳',
-    computer: 'apple',
-    phone: 'android',
-    tags: [
-      'Developer',
-      'Blogger',
-      'JavaScript',
-      'Front End',
-      'CSS',
-      'React',
-      'Sass',
-      'Next',
-    ],
-  },
-  {
     name: 'Mac App Index',
     description:
       'Independent Mac app catalog and editorial setup for testing Apple Silicon hardware, native macOS utilities, and developer tools.',
