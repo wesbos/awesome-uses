@@ -7127,17 +7127,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Seagyn Davis',
-    description: 'Full stack human. Hobby runner. Mainly a husband and dad.',
-    url: 'https://www.seagyndavis.com/uses',
-    twitter: '@seagyn',
-    emoji: '🙈',
-    country: '🇿🇦',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: ['Laravel', 'React', 'Kubernetes', 'Really Full Stack'],
-  },
-  {
     name: 'Hayden Kowalchuk',
     description: 'Dreamcast and PSP enthusiast and gamedev.',
     url: 'https://haydenkowalchuk.github.io/blog/#/uses',
