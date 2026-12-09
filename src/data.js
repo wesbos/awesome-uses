@@ -8549,22 +8549,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Patrick Lee',
-    description:
-      'Software Engineer, Engineering Manager, and Productivity tool nerd',
-    url: 'https://patricklee.nyc/uses',
-    emoji: '🤷🏻‍♂️',
-    country: '🇺🇸',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'Software Engineer',
-      'Engineering Manager',
-      'Productivity tools',
-      'Frontend Developer',
-    ],
-  },
-  {
     name: 'Ajmal Afif',
     description: 'Digital designer',
     url: 'https://ajmalafif.com/uses',
