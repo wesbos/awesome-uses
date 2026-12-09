@@ -16454,28 +16454,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Liam Richardson',
-    description:
-      'User Interface developer focusing on Performance, A11y and CSS',
-    url: 'https://discoliam.com/uses/',
-    twitter: '@discoliam',
-    emoji: '🍕',
-    country: '🇨🇦',
-    computer: 'apple',
-    phone: 'android',
-    tags: [
-      'Front End',
-      'HTML',
-      'CSS',
-      'JavaScript',
-      'a11y',
-      'Performance',
-      'Design Systems',
-      'Sass',
-      'Wordpress',
-    ],
-  },
-  {
     name: 'Serghei Cebotari',
     description:
       'Software Developer specializing in building highly interactive web applications',
