@@ -16684,17 +16684,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Terry Godier',
-    description: 'A developer and marketer of fine internet products.',
-    url: 'https://terrygodier.com/uses',
-    twitter: '@terrygodier',
-    emoji: '🇺🇸',
-    country: '🇺🇸',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: ['Developer', 'Marketer', 'Writer', 'PHP', 'Laravel'],
-  },
-  {
     name: 'James Brooks',
     description: 'Software Developer at Laravel and Podcaster',
     url: 'https://james.brooks.page/uses/',
