@@ -11714,27 +11714,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Sebastien Elet',
-    description:
-      'Full stack javascript developer which also loves ops and automation',
-    url: 'https://www.notion.so/Dev-environment-ec11cb5bd0594c16a3c6338e6aa4f5b9',
-    twitter: '@SebastienElet',
-    emoji: '🚀',
-    country: '🇫🇷',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'Developer',
-      'Vim',
-      'Ops',
-      'Docker',
-      'Javascript',
-      'Typescript',
-      'Node.js',
-      'Back End',
-    ],
-  },
-  {
     name: 'Nathan Arthur',
     description:
       'Full-stack web developer building tools for productivity when productivity is hard',
