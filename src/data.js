@@ -7397,32 +7397,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Amolith',
-    description:
-      'Musician, developer, sysadmin, co-host of the Linux Lads, small business owner, and founder of not-for-profit NixNet',
-    url: 'https://secluded.site/uses/',
-    emoji: '🌳',
-    country: '🇺🇸',
-    computer: 'linux',
-    phone: 'android',
-    tags: [
-      'Full Stack',
-      'CSS',
-      'HTML',
-      'Blogger',
-      'Engineer',
-      'Entrepreneur',
-      'Web Developer',
-      'Back End',
-      'DevOps',
-      'Linux',
-      'Open Source Software',
-      'Vim',
-      'Emacs',
-      'Forgejo',
-    ],
-  },
-  {
     name: 'Ayush Gupta',
     description:
       'React & React Native developer, passionate photographer, technical writer and occasionaly designer.',
