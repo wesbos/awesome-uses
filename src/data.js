@@ -7769,25 +7769,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Patrik Trefil',
-    description: 'Developer from Europe, Linux and open-source fan',
-    url: 'https://patriktrefil.com/uses/',
-    twitter: '@PatrikTrefil',
-    emoji: '🦁',
-    country: '🇪🇺',
-    computer: 'linux',
-    phone: 'iphone',
-    tags: [
-      'HTML',
-      'CSS',
-      'JavaScripts',
-      'Hugo',
-      'Python',
-      'Linux',
-      'Open Source Software',
-    ],
-  },
-  {
     name: 'Michael Kitzman',
     description:
       'Frontend Engineer who loves sports 🏈 🏀 ⚽ , music 🎸, design 🎨 and hot sauce ❤️‍🔥.',
