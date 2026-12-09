@@ -13762,25 +13762,6 @@ module.exports = [
     tags: ['Go', 'Python', 'JavaScript', 'TypeScript', 'React', 'Vue'],
   },
   {
-    name: 'Marco Poletto',
-    description:
-      'Engineering Manager @ Laiye, Frontend Developer, UI engineer, Mentor',
-    url: 'https://poletto.dev/uses/',
-    twitter: '@polettoweb',
-    emoji: '🔥',
-    country: '🇮🇹',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'Manager',
-      'JavaScript',
-      'Vue.js',
-      'ReactJS',
-      'GraphQL',
-      'Front End',
-    ],
-  },
-  {
     name: 'Tim Teege',
     description: 'Web Studio CEO, Former Frontend Dev, Blogger, Ultrarunner',
     url: 'https://www.teesche.com/uses/',
