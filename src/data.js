@@ -8752,6 +8752,17 @@ module.exports = [
     ],
   },
   {
+    name: 'voitech',
+    description:
+      'EdTech materials and software for after-school education companies, AI implementation and one-person IT department',
+    url: 'https://voitech.lol/uses/',
+    country: '🇵🇱',
+    mastodon: '@voitech@mastodon.social',
+    computer: 'apple',
+    phone: 'iphone',
+    tags: ['Apple', 'macOS', 'Obsidian', 'Personal Knowledge Management', 'Privacy', 'Security', 'Self-hosting', 'AI Agents', 'EdTech'],
+  },
+  {
     name: 'Ben Brougher',
     description:
       'Full stack enterprise web devloper from the Pacific Northwest.',
