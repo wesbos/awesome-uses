@@ -7843,27 +7843,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Andrew Gilliland',
-    description:
-      'Web Developer, Co-Organizer Pensacola Devs, Certified Personal Trainer, Yacht Rocker, and Brand Ambassador for Blockbuster Video',
-    url: 'https://www.andrewgilliland.dev/uses/',
-    twitter: '@droidgilliland',
-    emoji: '📼',
-    country: '🇺🇸',
-    computer: 'windows',
-    phone: 'iphone',
-    tags: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-      'React',
-      'Gatsby',
-      'Next',
-      'Node.js',
-      'MongoDB',
-    ],
-  },
-  {
     name: 'Adi Purnomo',
     description: 'Front End Developer x Network Engineer',
     url: 'https://github.com/medival/uses/',
