@@ -15907,17 +15907,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Mahmoud Ashraf',
-    description: 'Front-End Developer, sometimes do backend stuff.',
-    url: 'http://mahmoudashraf.dev/uses',
-    twitter: '@_22mahmoud',
-    emoji: '🧠',
-    country: '🇪🇬',
-    computer: 'linux',
-    phone: 'android',
-    tags: ['JavaScript', 'TypeScript', 'React', 'Node.js', 'GraphQl', 'Svelte'],
-  },
-  {
     name: 'Charlie Say',
     description: 'Another bald Full Stack developer from Manchester UK',
     url: 'https://www.charliesay.xyz/uses',
