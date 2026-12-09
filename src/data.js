@@ -18544,26 +18544,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Dave Berning',
-    description:
-      'Developer, author, rocker, Nintendo enthusiast. I also co-organize the CodePen Cincinnati Meetups.',
-    url: 'https://daveberning.io/uses/',
-    twitter: '@daveberning',
-    emoji: '🦄',
-    country: '🇺🇸',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'JavaScript',
-      'Typescript',
-      'HTML',
-      'CSS',
-      'Vue.js',
-      'Developer',
-      'Writer',
-    ],
-  },
-  {
     name: 'Jan-Lukas Else',
     description: 'Software Developer & Blogger',
     url: 'https://janlukas.blog/uses',
