@@ -9529,27 +9529,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Ruben Janssen',
-    description: 'Front-end Developer, Gadget G33k, Guild Lead',
-    url: 'https://rubenjanssen.me/uses',
-    twitter: '@RubenJ',
-    emoji: '🦄',
-    country: '🇳🇱',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'Developer',
-      'Front End',
-      'UX Developer',
-      'JavaScript',
-      'CSS',
-      'Semantics',
-      'Vue.js',
-      'DevOps',
-      'Motorcycle',
-    ],
-  },
-  {
     name: 'Nikola Đuza',
     description:
       'Nikola helps developers improve their productivity by sharing pragmatic advice & applicable knowledge on JavaScript and Ruby.',
