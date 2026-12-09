@@ -389,6 +389,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Celso Palmeira Neto](https://celsoneto.com.br/uses) — Software Engineer focused on Backend development
 * [Cmax](https://cmax-cmd.github.io/setup.html) — Automates invoice sorting with n8n at work. At home: an all-white Ryzen PC, a sim rig and a cherry tree drawn in ASCII.
 * [Gabor Gyure](https://www.gaborgyure.com/uses) — Fullstack developer with lots of love for industry and engineering in Europe. In love with boardsports, the semantic and accessible web
+* [voitech](https://voitech.lol/uses/) — EdTech materials and software for after-school education companies, AI implementation and one-person IT department
 * [Ben Brougher](https://benbrougher.tech/uses) — Full stack enterprise web devloper from the Pacific Northwest.
 * [Diogo Moreira](https://diogomoreira.dev/uses) — Professor, Software Engineer and Researcher.
 * [Philip Van Raalte](https://philvr.ca/uses) — Full Stack Developer that loves music

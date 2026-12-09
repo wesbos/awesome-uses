@@ -8760,7 +8760,17 @@ module.exports = [
     mastodon: '@voitech@mastodon.social',
     computer: 'apple',
     phone: 'iphone',
-    tags: ['Apple', 'macOS', 'Obsidian', 'Personal Knowledge Management', 'Privacy', 'Security', 'Self-hosting', 'AI Agents', 'EdTech'],
+    tags: [
+      'Apple',
+      'macOS',
+      'Obsidian',
+      'Personal Knowledge Management',
+      'Privacy',
+      'Security',
+      'Self-hosting',
+      'AI Agents',
+      'EdTech',
+    ],
   },
   {
     name: 'Ben Brougher',
