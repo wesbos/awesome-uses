@@ -14345,7 +14345,7 @@ module.exports = [
   {
     name: 'Scott Tolinski',
     description: 'Web Developer, Tutorial Maker, Podcaster, Bboy',
-    url: 'https://scotttolinski.com/uses',
+    url: 'https://scotttolinski.com/posts/uses',
     emoji: '🤸',
     country: '🇺🇸',
     computer: 'apple',
