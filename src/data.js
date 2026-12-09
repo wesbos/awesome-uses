@@ -3414,25 +3414,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Jana',
-    description: 'Full Stack Developer & Javascript Enthusiast',
-    url: 'https://janasundar.dev/uses',
-    twitter: '@jana__sundar',
-    emoji: '🤘',
-    country: '🇮🇳',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'Front End',
-      'Engineer',
-      'Developer',
-      'Designer',
-      'Next.js',
-      'JavaScript',
-      'TypeScript',
-    ],
-  },
-  {
     name: 'Mounis Bhat',
     description:
       'Full-stack developer focused on TypeScript, Go, Linux, and fast tools.',
