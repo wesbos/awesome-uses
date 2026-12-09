@@ -6746,7 +6746,7 @@ module.exports = [
   {
     name: 'Vega Deftwing',
     description: 'Furry forging firmware from frustration',
-    url: 'https://opguides.info/posts/uses/',
+    url: 'https://opguides.info/uses/',
     twitter: '@Vega_DW',
     emoji: '🪽',
     country: '🇺🇸',
