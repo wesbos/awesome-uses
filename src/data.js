@@ -14016,28 +14016,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Andrei Racasan',
-    description:
-      'Full Stack Developer with a passion for finding pragmatic solutions to technical challenges.',
-    url: 'https://www.andreiracasan.com/setup',
-    emoji: '🌍',
-    country: '🇷🇴',
-    computer: 'linux',
-    phone: 'android',
-    tags: [
-      'Full Stack',
-      'Developer',
-      'React',
-      'TypeScript',
-      'JavaScript',
-      'Python',
-      'Node.js',
-      'Express',
-      'MongoDB',
-      'MERN',
-    ],
-  },
-  {
     name: 'Sergey Panteleev',
     description: 'PHP 8.2 Release Manager',
     url: 'https://sergeypanteleev.com/en/uses',
