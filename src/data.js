@@ -11142,17 +11142,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Ali Şen',
-    description: 'Full Stack Developer',
-    url: 'https://alisen.me/uses',
-    twitter: '@alisen_js',
-    emoji: '🚀',
-    country: '🇹🇷',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: ['Developer', 'Full Stack', 'JavaScript', 'PHP', 'SQL'],
-  },
-  {
     name: 'James Atkinson',
     description: 'Designer and front-end developer, based in the UK.',
     url: 'https://www.jamesatkinson.me/uses',
