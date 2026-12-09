@@ -9298,17 +9298,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Bhargav Kowshik',
-    description: 'Engineer learning neuroscience and machine learning.',
-    url: 'https://bkowshik.in/uses/',
-    country: '🇮🇳',
-    emoji: '🧠',
-    computer: 'apple',
-    phone: 'iphone',
-    twitter: '@bkowshik',
-    tags: ['Python', 'NeuroAI', 'BCI'],
-  },
-  {
     name: 'Konrad Wright',
     description:
       'Senior DevOps engineer making specialized tools for people with problems, then scaling them to many users.',
