@@ -16222,26 +16222,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Karel De Smet',
-    description:
-      'Lecturer in web development. Loves building and maintaining software.',
-    url: 'https://kareldesmet.be/uses',
-    emoji: '🎃',
-    country: '🇧🇪',
-    computer: 'apple',
-    phone: 'android',
-    tags: [
-      'Javascript',
-      'HTML',
-      'CSS',
-      'Typescript',
-      'Angular',
-      'React',
-      'Node.js',
-      'Express',
-    ],
-  },
-  {
     name: 'Alberto Fortes',
     description:
       'Senior Front-end developer with strong aesthetic sense. Building cool websites and apps as Front-end Team lead at Avallain.',
