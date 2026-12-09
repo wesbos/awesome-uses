@@ -17441,27 +17441,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Ben Leivian',
-    description: 'A “seasoned” full-stack developer & visual designer 🍔',
-    url: 'https://benleivian.com/uses',
-    twitter: '@benleivian',
-    emoji: '🍔',
-    country: '🇺🇸',
-    computer: 'apple',
-    phone: 'iphone',
-    tags: [
-      'Full Stack',
-      'Developer',
-      'Designer',
-      'PHP',
-      'JavaScript',
-      'Laravel',
-      'Vue.js',
-      'Node.js',
-      'Docker',
-    ],
-  },
-  {
     name: 'Stephen Senkomago Musoke',
     description:
       'Software Engineer, eHealth Technologist, PHP Lover by night, Muganda, Goat Meat for Life, Coffee Drinker',
