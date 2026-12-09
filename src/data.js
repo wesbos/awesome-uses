@@ -12263,25 +12263,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Matt Litzinger',
-    description: 'Web Developer',
-    url: 'https://mlitzinger.com/uses/',
-    twitter: '@mattlitzinger',
-    emoji: '🤘',
-    country: '🇺🇸',
-    computer: 'windows',
-    phone: 'iphone',
-    tags: [
-      'Web Development',
-      'Full Stack',
-      'WordPress',
-      'Accessibility',
-      'JavaScript',
-      'Vue.js',
-      'CSS',
-    ],
-  },
-  {
     name: 'Nathan Knowler',
     description:
       'Developer focused on making the Web accessible, beautiful, and fun.',
