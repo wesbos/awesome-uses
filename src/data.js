@@ -16027,28 +16027,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Dale French',
-    description:
-      'Full Stack Developer from South Africa. Skateboarder. Front End Enthusiast.',
-    url: 'https://dalefrench.dev/uses',
-    twitter: '@dalefrench0',
-    emoji: '🏄🏻‍♂️',
-    country: '🇿🇦',
-    computer: 'apple',
-    phone: 'android',
-    tags: [
-      'Full Stack',
-      'Front End',
-      'TypeScript',
-      'JavaScript',
-      'Design Systems',
-      'React',
-      'React Native',
-      'Node.js',
-      'Remote',
-    ],
-  },
-  {
     name: 'Jordan Elver',
     description: 'Full Stack developer who loves Ruby, Elixir, and Rust.',
     url: 'https://elver.me/uses/',
