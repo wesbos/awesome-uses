@@ -4581,16 +4581,6 @@ module.exports = [
     ],
   },
   {
-    name: 'Dominic Ruggiero',
-    description: 'Student and idiot',
-    url: 'https://userexe.me/uses',
-    twitter: '@user____exe',
-    emoji: '👋',
-    country: '🇺🇸',
-    computer: 'linux',
-    tags: ['Student', 'Node.js', 'Javascript', 'Ubuntu'],
-  },
-  {
     name: 'Valon Cengaj',
     description:
       'Full-Stack Web Developer based in Vienna, building with Vue, Nuxt, TypeScript and WordPress.',
