@@ -3,6 +3,7 @@ import PropTypes from 'prop-types';
 import { name } from 'country-emoji';
 import { useParams } from '@remix-run/react';
 import * as icons from '../util/icons';
+import mastodonValidation from '../util/mastodon.cjs';
 
 export default function Person({ person }) {
   const url = new URL(person.url);
@@ -141,7 +142,7 @@ Person.propTypes = {
       }
     },
     mastodon(props, propName, componentName) {
-      if (!/^@(\w){1,30}@(\w)+\.(\w)+$/.test(props[propName])) {
+      if (!mastodonValidation.isValidMastodonHandle(props[propName])) {
         return new Error(
           `Invalid prop \`${propName}\` supplied to` +
             ` \`${componentName}\`. This isn't a legit Mastodon handle.`
