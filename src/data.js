@@ -103,7 +103,7 @@ module.exports = [
     name: 'Steven W. Buehler',
     description:
       'Gloriously awkward 50-something. Reporting Administrator/Developer. Musician. Disney World Junkie.',
-    url: 'https://swb72.us/uses',
+    url: 'https://www.thestudyofstarlight.com/uses',
     country: '🇺🇸',
     emoji: '🤪',
     computer: 'apple',
@@ -117,7 +117,7 @@ module.exports = [
       'Toad Data Point',
       'Geocacher',
       'Python',
-      'Google Gemini',
+      'Claude',
       'Christian',
     ],
   },
