@@ -34,7 +34,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Dou](https://educatedkanak.de/uses/) — Writing about migration and discrimination in Germany. Free, open-source and self-hostable tools behind the blog.
 * [Dzubayyan Ahmad](https://masdzub.com/uses) — Building reliable, scalable infrastructure and solving complex technical challenges with automation and monitoring.
 * [Built By Pete](https://builtbypete.net/uses) — Tech, Networking, Smart Home, DIY & Maker project enthusiast
-* [Steven W. Buehler](https://swb72.us/uses) — Gloriously awkward 50-something. Reporting Administrator/Developer. Musician. Disney World Junkie.
+* [Steven W. Buehler](https://www.thestudyofstarlight.com/uses) — Gloriously awkward 50-something. Reporting Administrator/Developer. Musician. Disney World Junkie.
 * [Annabelle Feiler](https://sparks-of-joy.neocities.org/uses) — Artist and freelance designer
 * [Abyan Raditya](https://www.byanrkh.cc/writings/uses) — Develoepr & Musician
 * [Angad Singh](https://singhangad.in/uses) — Lead Software Engineer specializing in Android Development
