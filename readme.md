@@ -720,6 +720,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Jenna Pederson](https://jennapederson.com/uses) — Technical entrepreneur with a passion for community and equity-building
 * [Stephen Senkomago Musoke](https://ssmusoke.com/uses) — Software Engineer, eHealth Technologist, PHP Lover by night, Muganda, Goat Meat for Life, Coffee Drinker
 * [Thorsten Hans](https://thorsten-hans.com/uses/) — Cloud-Native software developer from Germany.
+* [Jonas Neergaard Jacobsen](https://jonas-nj.dev/uses) — Frontend developer based in Copenhagen. I care about quality, accessibility and the details that make digital experiences feel effortless.
 * [Iñigo Ochoa](https://inigochoa.me/uses/) — Backend, basketball, music.
 * [Tony Mannino](http://spaghet.me/uses/) — Full-Stack developer
 * [Victor Kropp](https://victor.kropp.name/uses) — Software Engineer, Team Lead, Husband, Father, and Triathlete
