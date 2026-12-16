@@ -132,6 +132,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Genís Matutes](https://eclecticprogrammer.dev/uses/) — Father. Product before code. Remote hooligan. No booze. No coffee.
 * [Ed Stuurman](https://www.home-lab.net/uses) — Infrastructure & Reliability Engineer in Tokyo, Japan. Single-box Proxmox VE homelab with native ZFS, split-horizon DNS, WireGuard cloud bridge, and self-hosted stack.
 * [Jakob Greenfeld](https://jakobgreenfeld.com/uses) — Founder
+* [tekphloyd](https://tekphloyd.com/posts/uses) — MuleSoft Integration Architect
 * [Bino Kochumol Varghese](https://binovarghese.com/uses/) — Developer and Writer
 * [John Hammond](https://mathsquirrel.com/posts/2024/01/uses/) — Teaching Professor and Nerd
 * [Daniel Rotter](https://danielrotter.at/uses) — Senior Fullstack Developer at Yummy Publishing and organizer of the VlbgWebDev Meetup
