@@ -7,6 +7,7 @@ const https = require('https');
 const path = require('path');
 const ts = require('typescript');
 const flags = require('./flags.js');
+const { MASTODON_HANDLE_PATTERN } = require('../src/util/mastodon.cjs');
 
 /* eslint-disable @typescript-eslint/no-unsafe-argument, @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-return */
 module.exports.parseDataSource = function (source) {
@@ -98,7 +99,7 @@ module.exports.Schema = Joi.object({
     .valid(...flags)
     .required(),
   twitter: Joi.string().pattern(new RegExp(/^@?(\w){1,15}$/)),
-  mastodon: Joi.string().pattern(new RegExp(/^@(\w){1,30}@(\w)+\.(.?\w)+$/)),
+  mastodon: Joi.string().pattern(MASTODON_HANDLE_PATTERN),
   bluesky: Joi.string().pattern(new RegExp(/^[\w-]+\.(?:[\w-]+\.)?[\w-]+$/)),
   emoji: Joi.string().allow(''),
   computer: Joi.string().valid('apple', 'windows', 'linux', 'bsd'),
