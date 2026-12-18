@@ -10432,6 +10432,27 @@ module.exports = [
     ],
   },
   {
+    name: 'Brendan Ardagh',
+    description: 'Co-founder & CTO at Provision Software, building AI for construction and self-hosted agent systems.',
+    url: 'https://brendanardagh.com/uses',
+    twitter: '@brendanardagh',
+    emoji: '🏗️',
+    country: '🇨🇦',
+    computer: 'apple',
+    phone: 'iphone',
+    tags: [
+      'AI',
+      'CTO',
+      'Python',
+      'TypeScript',
+      'Swift',
+      'Astro',
+      'Linux',
+      'Cloudflare',
+      'Self-Hosting',
+    ],
+  },
+  {
     name: 'Wes Bos',
     description:
       'Maker of this site. Web Developer, Tutorial Maker, Syntax.fm Podcaster, BBQ Lover',
