@@ -465,6 +465,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Tetri Mesquita](https://tetri.net/uses) — Software Architect, specialist in Full Stack C#, innovator in Technology for Agribusiness
 * [Pedro Filho](https://pedroapfilho.com/uses) — Product engineer. Usually working in crypto, but always learning something new.
 * [Saurabh Sharma](https://itsjzt.com/uses) — Full stack web developer making e-commerce websites and SaaS
+* [Brendan Ardagh](https://brendanardagh.com/uses) — Co-founder & CTO at Provision Software, building AI for construction and self-hosted agent systems.
 * [Wes Bos](https://wesbos.com/uses) — Maker of this site. Web Developer, Tutorial Maker, Syntax.fm Podcaster, BBQ Lover
 * [Frugence Fidel](https://frugencefidel.com/uses) — I'm 🇹🇿 React Developer
 * [Olakunlevpn](https://olakunlevpn.github.io/uses) — Web Developer. Laravel, PHP, JavaScript and AWS. Helping others become developers too.
