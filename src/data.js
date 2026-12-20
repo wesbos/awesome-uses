@@ -718,7 +718,8 @@ module.exports = [
   },
   {
     name: 'Ryan Lee',
-    description: 'AWS Technician, content creator and software developer. Building software for myself and other content creators.',
+    description:
+      'AWS Technician, content creator and software developer. Building software for myself and other content creators.',
     url: 'https://rython.dev/uses',
     emoji: '🐐',
     country: '🇲🇾',
@@ -741,7 +742,7 @@ module.exports = [
       'AWS',
       'CI/CD',
       'Bun',
-      'Zed'
+      'Zed',
     ],
   },
   {

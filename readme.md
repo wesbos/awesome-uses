@@ -62,6 +62,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Omid Farhang](https://omid.dev/uses/) — Frontend Architect & Engineering Lead
 * [Chris B MN](https://chrisbmn.com/uses) — Lead Infrastructure Engineer with a /colophon page and deeply questionable hobbies
 * [Djamel Bougouffa](https://djamel-bougouffa.com/uses) — Full-Stack Software Engineer specializing in TypeScript, Rust, RAG and agentic AI workflows
+* [Ryan Lee](https://rython.dev/uses) — AWS Technician, content creator and software developer. Building software for myself and other content creators.
 * [Mara Masaeva](https://messier-systems.vercel.app/uses) — AI engineer, electronic music producer & writer. Building production AI systems, MCP servers, and generative sound.
 * [Ethan Plant](https://ethanplant.ca/uses) — Software engineer working on cloud infrastructure. Writing about digital ownership.
 * [Benbxyz](https://benbxyz.com/uses) — Software engineer for 20+ years, now mostly managing a team of AI agents. Outdoors and 80s synth enthusiast.
