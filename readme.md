@@ -66,6 +66,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Mara Masaeva](https://messier-systems.vercel.app/uses) — AI engineer, electronic music producer & writer. Building production AI systems, MCP servers, and generative sound.
 * [Ethan Plant](https://ethanplant.ca/uses) — Software engineer working on cloud infrastructure. Writing about digital ownership.
 * [Benbxyz](https://benbxyz.com/uses) — Software engineer for 20+ years, now mostly managing a team of AI agents. Outdoors and 80s synth enthusiast.
+* [Rodney Osodo](https://www.rodneyosodo.com/uses) — Backend and distributed systems engineer in Nairobi building IoT platforms, message brokers, and hardware tools in Go, Rust, and TypeScript.
 * [Alex Polonsky](https://alexpolonsky.com/uses/) — Builder and product marketer interested in technology and culture.
 * [Thamara Kandabada](https://thamara.co.uk/uses) — Generalist & Tinkerer. Internet person.
 * [Nishil Kapadia](https://www.nish7.io/uses) — Software Engineer -- building compilers and backend tools.
