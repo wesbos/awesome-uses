@@ -813,6 +813,33 @@ module.exports = [
     ],
   },
   {
+    name: 'Rodney Osodo',
+    description:
+      'Backend and distributed systems engineer in Nairobi building IoT platforms, message brokers, and hardware tools in Go, Rust, and TypeScript.',
+    url: 'https://www.rodneyosodo.com/uses',
+    country: '🇰🇪',
+    emoji: '🦁',
+    twitter: '@b1ackd0t',
+    computer: 'linux',
+    phone: 'android',
+    tags: [
+      'Go',
+      'Rust',
+      'IoT',
+      'Distributed Systems',
+      'Backend',
+      'TypeScript',
+      'React',
+      'Next.js',
+      'PostgreSQL',
+      'Docker',
+      'Kubernetes',
+      'Terraform',
+      'Arch Linux',
+      'Homelab',
+    ],
+  },
+  {
     name: 'Alex Polonsky',
     description:
       'Builder and product marketer interested in technology and culture.',
