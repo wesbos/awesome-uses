@@ -8099,6 +8099,29 @@ module.exports = [
     tags: ['Ansible', 'DevOps', 'Docker', 'Linux', 'Sysadmin'],
   },
   {
+    name: 'Diogo Palhais',
+    description:
+      'Senior software engineer in Porto, building web and web3 apps. My uses page is a spread in a scrapbook.',
+    url: 'https://diogopalhais.xyz/uses',
+    twitter: '@diogopalhais',
+    emoji: '📒',
+    country: '🇵🇹',
+    computer: 'apple',
+    phone: 'iphone',
+    tags: [
+      'Software Engineer',
+      'Full Stack',
+      'TypeScript',
+      'React',
+      'Astro',
+      'web3',
+      'VS Code',
+      'iTerm2',
+      'Claude Code',
+      'macOS',
+    ],
+  },
+  {
     name: 'Afaq Rashid',
     description:
       'Full-stack developer building for the web with Next.js, React and TypeScript.',
