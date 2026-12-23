@@ -238,6 +238,26 @@ module.exports = [
     ],
   },
   {
+    name: 'Akash Muni',
+    description:
+      'Full-Stack AI Engineer in India building web apps, mobile apps, AI features and automation.',
+    url: 'https://akashmuni.com/uses',
+    country: '🇮🇳',
+    twitter: '@akashmuni27',
+    computer: 'apple',
+    tags: [
+      'Full Stack',
+      'AI',
+      'TypeScript',
+      'React',
+      'Next.js',
+      'React Native',
+      'Node.js',
+      'Python',
+      'WordPress',
+    ],
+  },
+  {
     name: 'Kamal Hosen',
     description:
       'Full-stack developer and product builder working across SaaS, web applications, WordPress, and developer tools.',
