@@ -362,6 +362,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Axel Martínez](https://ackzell.dev/uses) — Mexican software engineer focused on the frontend and JS/TS (Vue, if you give me a choice). Eternal apprentice of web technologies.
 * [Camille Hodoul](https://camillehdl.dev/uses/) — Remote fullstack developer, mostly Javascript & PHP
 * [Diogo Ferreira](https://diogoferreira.pt/uses) — Linux System Administrator and DevOps aficionado. Sometimes I write on the internet.
+* [Diogo Palhais](https://diogopalhais.xyz/uses) — Senior software engineer in Porto, building web and web3 apps. My uses page is a spread in a scrapbook.
 * [Afaq Rashid](https://www.afaqrashid.com/uses) — Full-stack developer building for the web with Next.js, React and TypeScript.
 * [Zlatan Stajic](https://zlatanstajic.com/uses) — Senior Backend Engineer PHP & Laravel
 * [Guillaume Briday](https://guillaumebriday.fr/uses) — Senior Full Stack developer and DevOps
