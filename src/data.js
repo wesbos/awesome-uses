@@ -10401,6 +10401,26 @@ module.exports = [
     ],
   },
   {
+    name: 'Adam Mudianto',
+    description:
+      'Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and have made software since 2015.',
+    url: 'https://mudiadamz.github.io/uses/',
+    country: '🇮🇩',
+    computer: 'windows',
+    tags: [
+      'Developer Lead',
+      'JavaScript',
+      'Python',
+      'Rust',
+      'Tauri',
+      'Next.js',
+      'AI Agents',
+      'Claude Code',
+      'WSL',
+      'Open Source',
+    ],
+  },
+  {
     name: 'Max Bonnefin',
     description: 'Senior back-end software engineer in Chesterfield, England.',
     url: 'https://bonnef.in/uses',
