@@ -10484,6 +10484,27 @@ module.exports = [
     ],
   },
   {
+    name: 'Chandraprakash Darji',
+    description:
+      'Software engineer working on TypeScript backends, architecture and DevOps.',
+    url: 'https://www.elregaldo.com/uses',
+    country: '🇮🇳',
+    twitter: '@chandra_7852',
+    computer: 'apple',
+    phone: 'iphone',
+    tags: [
+      'Software Engineer',
+      'Full Stack',
+      'Backend',
+      'DevOps',
+      'TypeScript',
+      'Astro',
+      'Neovim',
+      'tmux',
+      'Fish',
+    ],
+  },
+  {
     name: 'Pedro Filho',
     description:
       'Product engineer. Usually working in crypto, but always learning something new.',
