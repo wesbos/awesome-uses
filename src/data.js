@@ -8169,6 +8169,26 @@ module.exports = [
     ],
   },
   {
+    name: 'Igor Konoiko',
+    description:
+      'Full stack engineer. In web development since 2012, now also building mobile apps and games',
+    url: 'https://j-tap.vr9.pro/en/uses',
+    country: '🇪🇨',
+    computer: 'apple',
+    tags: [
+      'Full Stack',
+      'TypeScript',
+      'Vue.js',
+      'Nuxt',
+      'Node.js',
+      'Laravel',
+      'Docker',
+      'VS Code',
+      'Claude Code',
+      'macOS',
+    ],
+  },
+  {
     name: 'Afaq Rashid',
     description:
       'Full-stack developer building for the web with Next.js, React and TypeScript.',
