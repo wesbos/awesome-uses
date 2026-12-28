@@ -469,6 +469,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Max Bonnefin](https://bonnef.in/uses) — Senior back-end software engineer in Chesterfield, England.
 * [João Pescada](https://joaopescada.com/uses) — Technologist and Consultant for web apps
 * [Tetri Mesquita](https://tetri.net/uses) — Software Architect, specialist in Full Stack C#, innovator in Technology for Agribusiness
+* [Chandraprakash Darji](https://www.elregaldo.com/uses) — Software engineer working on TypeScript backends, architecture and DevOps.
 * [Pedro Filho](https://pedroapfilho.com/uses) — Product engineer. Usually working in crypto, but always learning something new.
 * [Saurabh Sharma](https://itsjzt.com/uses) — Full stack web developer making e-commerce websites and SaaS
 * [Brendan Ardagh](https://brendanardagh.com/uses) — Co-founder & CTO at Provision Software, building AI for construction and self-hosted agent systems.
