@@ -8417,7 +8417,8 @@ module.exports = [
   },
   {
     name: 'Samaira Noreen',
-    description: 'Freelance web developer and video editor: WordPress, Shopify and WooCommerce websites, video editing, motion graphics and AI video.',
+    description:
+      'Freelance web developer and video editor: WordPress, Shopify and WooCommerce websites, video editing, motion graphics and AI video.',
     url: 'https://samairanoreen.work/uses',
     emoji: '🎬',
     country: '🇵🇰',
