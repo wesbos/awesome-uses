@@ -8169,6 +8169,25 @@ module.exports = [
     ],
   },
   {
+    name: 'Nick Kavunenko',
+    description:
+      'AI engineer in Luxembourg. Builds AI agents and automation, creator of the open-source workflow engine ALLMA',
+    url: 'https://kavunenko.com/uses/',
+    country: '🇱🇺',
+    computer: 'windows',
+    tags: [
+      'AI Engineer',
+      'TypeScript',
+      'Node.js',
+      'AWS',
+      'Astro',
+      'VS Code',
+      'WSL',
+      'tmux',
+      'Claude Code',
+    ],
+  },
+  {
     name: 'Igor Konoiko',
     description:
       'Full stack engineer. In web development since 2012, now also building mobile apps and games',
