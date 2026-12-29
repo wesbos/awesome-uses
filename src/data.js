@@ -1041,6 +1041,32 @@ module.exports = [
     ],
   },
   {
+    name: 'Giuseppe Frattura',
+    description:
+      'Software developer in Milan building backend systems, homelab tools, and macOS apps. Passionate about AI, photography, and running.',
+    url: 'https://www.giuseppefrattura.com/uses/',
+    country: '🇮🇹',
+    emoji: '📸',
+    computer: 'apple',
+    phone: 'iphone',
+    twitter: '@PeppeFrattura',
+    tags: [
+      'Java',
+      'Spring Boot',
+      'Docker',
+      'Astro',
+      'SwiftUI',
+      'macOS',
+      'IntelliJ IDEA',
+      'Warp',
+      'Obsidian',
+      'AI',
+      'Homelab',
+      'Photography',
+      'Running',
+    ],
+  },
+  {
     name: 'Luca Lischetti',
     description:
       "Ciao! I'm another fellow developer, cook, hiker, dungeon crawler, and maker of things.",
