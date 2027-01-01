@@ -286,6 +286,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Andrej Gajdos](https://andrejgajdos.com/uses/) — Startup CTO | Tech Lead | Software Architect | Dev
 * [Emmanuel Gautier](https://www.emmanuelgautier.com/uses) — Solution Architect & Fullstack Developer living in France. Tech enthusiast and Data Lover.
 * [Emma Goto](https://www.emgoto.com/uses/) — Australian-Japanese software engineer and blogger
+* [Tito](https://mynameistito.com/uses) — I build developer tools and run game servers in New Zealand.
 * [Joseph Jude](https://jjude.com/uses/) — CTO | Podcast Host | Indie Developer | Homeschooling Dad
 * [Mahesh Rijal](https://maheshrijal.com/uses) — Human, Troubleshooter, Amateur Swimmer, Reader
 * [MITSUBOSHI Yuya](https://github.com/MITSUBOSHI/uses) — Software Engineer
