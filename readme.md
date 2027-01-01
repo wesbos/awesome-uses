@@ -363,6 +363,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Camille Hodoul](https://camillehdl.dev/uses/) — Remote fullstack developer, mostly Javascript & PHP
 * [Diogo Ferreira](https://diogoferreira.pt/uses) — Linux System Administrator and DevOps aficionado. Sometimes I write on the internet.
 * [Diogo Palhais](https://diogopalhais.xyz/uses) — Senior software engineer in Porto, building web and web3 apps. My uses page is a spread in a scrapbook.
+* [Nick Kavunenko](https://kavunenko.com/uses/) — AI engineer in Luxembourg. Builds AI agents and automation, creator of the open-source workflow engine ALLMA
 * [Igor Konoiko](https://j-tap.vr9.pro/en/uses) — Full stack engineer. In web development since 2012, now also building mobile apps and games
 * [Afaq Rashid](https://www.afaqrashid.com/uses) — Full-stack developer building for the web with Next.js, React and TypeScript.
 * [Zlatan Stajic](https://zlatanstajic.com/uses) — Senior Backend Engineer PHP & Laravel
