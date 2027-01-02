@@ -470,7 +470,7 @@ This readme is auto-generated from the data.js file, so please don't PR this fil
 * [Mac App Index](https://macappindex.com/uses) — Independent Mac app catalog and editorial setup for testing Apple Silicon hardware, native macOS utilities, and developer tools.
 * [Michael Rolfsen](https://boldandfriendly.de/uses) — Designer and Front-of-the-Front-End Dev. I suck at guitar.
 * [Michael Read](https://www.michaelcread.com/uses) — Full Stack Web Developer.
-* [Adam Mudianto](https://mudiadamz.github.io/uses/) — Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and have made software since 2015.
+* [Adam Mudianto](https://mudiadamz.github.io/uses/) — Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and gaming.men, a list of browser games made by Indonesians. Making software since 2015.
 * [Max Bonnefin](https://bonnef.in/uses) — Senior back-end software engineer in Chesterfield, England.
 * [João Pescada](https://joaopescada.com/uses) — Technologist and Consultant for web apps
 * [Tetri Mesquita](https://tetri.net/uses) — Software Architect, specialist in Full Stack C#, innovator in Technology for Agribusiness
