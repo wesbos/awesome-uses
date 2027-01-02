@@ -10529,7 +10529,7 @@ module.exports = [
   {
     name: 'Adam Mudianto',
     description:
-      'Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and have made software since 2015.',
+      'Developer lead from Indonesia. I lead the building of software, games and tools for AI agents, and gaming.men, a list of browser games made by Indonesians. Making software since 2015.',
     url: 'https://mudiadamz.github.io/uses/',
     country: '🇮🇩',
     computer: 'windows',
